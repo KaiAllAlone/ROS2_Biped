@@ -1,0 +1,39 @@
+running egg_info
+creating build/biped_sim/biped_sim.egg-info
+writing build/biped_sim/biped_sim.egg-info/PKG-INFO
+writing dependency_links to build/biped_sim/biped_sim.egg-info/dependency_links.txt
+writing entry points to build/biped_sim/biped_sim.egg-info/entry_points.txt
+writing requirements to build/biped_sim/biped_sim.egg-info/requires.txt
+writing top-level names to build/biped_sim/biped_sim.egg-info/top_level.txt
+writing manifest file 'build/biped_sim/biped_sim.egg-info/SOURCES.txt'
+reading manifest file 'build/biped_sim/biped_sim.egg-info/SOURCES.txt'
+writing manifest file 'build/biped_sim/biped_sim.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /root/ros2_ws/src/biped_sim/build/biped_sim/build
+creating /root/ros2_ws/src/biped_sim/build/biped_sim/build/lib
+creating /root/ros2_ws/src/biped_sim/build/biped_sim/build/lib/biped_sim
+copying biped_sim/__init__.py -> /root/ros2_ws/src/biped_sim/build/biped_sim/build/lib/biped_sim
+running install
+running install_lib
+creating /root/ros2_ws/src/biped_sim/install/biped_sim/lib/python3.10/site-packages/biped_sim
+copying /root/ros2_ws/src/biped_sim/build/biped_sim/build/lib/biped_sim/__init__.py -> /root/ros2_ws/src/biped_sim/install/biped_sim/lib/python3.10/site-packages/biped_sim
+byte-compiling /root/ros2_ws/src/biped_sim/install/biped_sim/lib/python3.10/site-packages/biped_sim/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /root/ros2_ws/src/biped_sim/install/biped_sim/share/ament_index
+creating /root/ros2_ws/src/biped_sim/install/biped_sim/share/ament_index/resource_index
+creating /root/ros2_ws/src/biped_sim/install/biped_sim/share/ament_index/resource_index/packages
+copying resource/biped_sim -> /root/ros2_ws/src/biped_sim/install/biped_sim/share/ament_index/resource_index/packages
+copying package.xml -> /root/ros2_ws/src/biped_sim/install/biped_sim/share/biped_sim
+creating /root/ros2_ws/src/biped_sim/install/biped_sim/share/biped_sim/launch
+copying launch/biped_sim.launch.py -> /root/ros2_ws/src/biped_sim/install/biped_sim/share/biped_sim/launch
+creating /root/ros2_ws/src/biped_sim/install/biped_sim/share/biped_sim/urdf
+copying urdf/biped.urdf -> /root/ros2_ws/src/biped_sim/install/biped_sim/share/biped_sim/urdf
+creating /root/ros2_ws/src/biped_sim/install/biped_sim/share/biped_sim/config
+copying config/controllers.yaml -> /root/ros2_ws/src/biped_sim/install/biped_sim/share/biped_sim/config
+running install_egg_info
+Copying build/biped_sim/biped_sim.egg-info to /root/ros2_ws/src/biped_sim/install/biped_sim/lib/python3.10/site-packages/biped_sim-0.0.1-py3.10.egg-info
+running install_scripts
+Installing biped_controller script to /root/ros2_ws/src/biped_sim/install/biped_sim/lib/biped_sim
+Installing plot_data script to /root/ros2_ws/src/biped_sim/install/biped_sim/lib/biped_sim
+writing list of installed files to '/root/ros2_ws/src/biped_sim/build/biped_sim/install.log'

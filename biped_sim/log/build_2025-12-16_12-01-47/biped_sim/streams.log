@@ -1,0 +1,41 @@
+[0.573s] Invoking command in '/root/ros2_ws/src/biped_sim': PYTHONPATH=/root/ros2_ws/src/biped_sim/build/biped_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/src/biped_sim/install/biped_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/biped_sim build --build-base /root/ros2_ws/src/biped_sim/build/biped_sim/build install --record /root/ros2_ws/src/biped_sim/build/biped_sim/install.log --single-version-externally-managed install_data
+[0.746s] running egg_info
+[0.746s] creating build/biped_sim/biped_sim.egg-info
+[0.746s] writing build/biped_sim/biped_sim.egg-info/PKG-INFO
+[0.746s] writing dependency_links to build/biped_sim/biped_sim.egg-info/dependency_links.txt
+[0.747s] writing entry points to build/biped_sim/biped_sim.egg-info/entry_points.txt
+[0.747s] writing requirements to build/biped_sim/biped_sim.egg-info/requires.txt
+[0.747s] writing top-level names to build/biped_sim/biped_sim.egg-info/top_level.txt
+[0.747s] writing manifest file 'build/biped_sim/biped_sim.egg-info/SOURCES.txt'
+[0.748s] reading manifest file 'build/biped_sim/biped_sim.egg-info/SOURCES.txt'
+[0.749s] writing manifest file 'build/biped_sim/biped_sim.egg-info/SOURCES.txt'
+[0.749s] running build
+[0.749s] running build_py
+[0.749s] creating /root/ros2_ws/src/biped_sim/build/biped_sim/build
+[0.749s] creating /root/ros2_ws/src/biped_sim/build/biped_sim/build/lib
+[0.749s] creating /root/ros2_ws/src/biped_sim/build/biped_sim/build/lib/biped_sim
+[0.749s] copying biped_sim/__init__.py -> /root/ros2_ws/src/biped_sim/build/biped_sim/build/lib/biped_sim
+[0.749s] running install
+[0.749s] running install_lib
+[0.750s] creating /root/ros2_ws/src/biped_sim/install/biped_sim/lib/python3.10/site-packages/biped_sim
+[0.750s] copying /root/ros2_ws/src/biped_sim/build/biped_sim/build/lib/biped_sim/__init__.py -> /root/ros2_ws/src/biped_sim/install/biped_sim/lib/python3.10/site-packages/biped_sim
+[0.750s] byte-compiling /root/ros2_ws/src/biped_sim/install/biped_sim/lib/python3.10/site-packages/biped_sim/__init__.py to __init__.cpython-310.pyc
+[0.750s] running install_data
+[0.750s] creating /root/ros2_ws/src/biped_sim/install/biped_sim/share/ament_index
+[0.750s] creating /root/ros2_ws/src/biped_sim/install/biped_sim/share/ament_index/resource_index
+[0.750s] creating /root/ros2_ws/src/biped_sim/install/biped_sim/share/ament_index/resource_index/packages
+[0.751s] copying resource/biped_sim -> /root/ros2_ws/src/biped_sim/install/biped_sim/share/ament_index/resource_index/packages
+[0.751s] copying package.xml -> /root/ros2_ws/src/biped_sim/install/biped_sim/share/biped_sim
+[0.751s] creating /root/ros2_ws/src/biped_sim/install/biped_sim/share/biped_sim/launch
+[0.751s] copying launch/biped_sim.launch.py -> /root/ros2_ws/src/biped_sim/install/biped_sim/share/biped_sim/launch
+[0.751s] creating /root/ros2_ws/src/biped_sim/install/biped_sim/share/biped_sim/urdf
+[0.751s] copying urdf/biped.urdf -> /root/ros2_ws/src/biped_sim/install/biped_sim/share/biped_sim/urdf
+[0.751s] creating /root/ros2_ws/src/biped_sim/install/biped_sim/share/biped_sim/config
+[0.751s] copying config/controllers.yaml -> /root/ros2_ws/src/biped_sim/install/biped_sim/share/biped_sim/config
+[0.751s] running install_egg_info
+[0.752s] Copying build/biped_sim/biped_sim.egg-info to /root/ros2_ws/src/biped_sim/install/biped_sim/lib/python3.10/site-packages/biped_sim-0.0.1-py3.10.egg-info
+[0.753s] running install_scripts
+[0.769s] Installing biped_controller script to /root/ros2_ws/src/biped_sim/install/biped_sim/lib/biped_sim
+[0.769s] Installing plot_data script to /root/ros2_ws/src/biped_sim/install/biped_sim/lib/biped_sim
+[0.769s] writing list of installed files to '/root/ros2_ws/src/biped_sim/build/biped_sim/install.log'
+[0.787s] Invoked command in '/root/ros2_ws/src/biped_sim' returned '0': PYTHONPATH=/root/ros2_ws/src/biped_sim/build/biped_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/src/biped_sim/install/biped_sim/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/biped_sim build --build-base /root/ros2_ws/src/biped_sim/build/biped_sim/build install --record /root/ros2_ws/src/biped_sim/build/biped_sim/install.log --single-version-externally-managed install_data

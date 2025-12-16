@@ -1,0 +1,4 @@
+[console_scripts]
+biped_controller = scripts.biped_controller:main
+plot_data = scripts.plot_joint_data:main
+
